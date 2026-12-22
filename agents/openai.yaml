@@ -1,0 +1,5 @@
+interface:
+  display_name: "Codebase Health"
+  short_description: "Audit and establish repository quality gates"
+policy:
+  allow_implicit_invocation: false
