@@ -2,7 +2,7 @@
 
 Find out which regressions your repository actually blocks. Codebase Health is a manually invoked agent skill that audits existing checks, proposes missing safeguards and helps implement approved changes in your own build and CI. The resulting checks run without an agent.
 
-Start with the [standard](references/standard.md) or use the [skill](SKILL.md). It includes TypeScript/JavaScript, C++ and Rust profiles that combine with web and audio checks. Other stacks need a project-specific mapping.
+Start with the [standard](references/standard.md) or use the [skill](SKILL.md). It includes TypeScript/JavaScript, C++ and Rust profiles that combine with web, audio and AI model checks. Other stacks need a project-specific mapping.
 
 ## Install
 
