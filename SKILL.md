@@ -29,6 +29,8 @@ Start with the audit. Propose the smallest effective set of changes. Identify co
 
 Wait for explicit owner approval covering the proposed edits, installations and CI changes. If scope changes, confirm the addition. Reuse native tasks and CI. Link settings from existing instructions only where needed. Keep the harness runnable without this skill.
 
+For a new or empty repository, skip the audit. The owner's request to build it covers the installs, settings and CI it needs. Put the gates in the first change, before most of the code, and list the choices for review with that change. There is no legacy to baseline, so start with every limit enforced and no exceptions.
+
 Run the applicable tiers. In disposable fixtures introduce one representative violation at a time, verify the expected diagnostic and nonzero exit through the entry point, then correct it and verify recovery. Test baseline substitution and growth where relevant. Check reference files stayed unchanged. Remove temporary artifacts, compare the final diff with the starting state and disclose unrelated changes without touching them.
 
 ### check [fast|full|deep]
