@@ -12,7 +12,7 @@ Treat arguments as a mode followed by optional scope. Default to `audit`. Clarif
 1. Read the target's instructions first. Record the working tree state and intended revision. Identify workspaces, entry points, build targets, manifests, lockfiles, generated and external code, CI, test runners and product constraints.
 2. Read the [standard](references/standard.md). Combine applicable profiles per component. Load only those needed.
    - [TypeScript and JavaScript](references/languages/typescript.md), [C++](references/languages/cpp.md), [Rust](references/languages/rust.md)
-   - [Web](references/applications/web.md), [Audio](references/applications/audio.md)
+   - [Web](references/applications/web.md), [Audio](references/applications/audio.md), [AI models](references/applications/ai.md)
    - For other stacks, map established native tools to the same requirements. Flag unverified mappings.
 3. Trace each relevant gate from local command through authoritative settings to CI enforcement. Check installed versions, actual input sets, thresholds, exceptions, baseline identities and failure propagation. Look for green jobs that skip work.
 4. Inspect commands and lifecycle hooks before execution. In read-only modes never install, fix, build in place if it writes, refresh references, or edit files. Use an isolated disposable copy for checks that need outputs when safe and representative. Otherwise report the blocker. Never discard user changes or run untrusted code with secrets.
