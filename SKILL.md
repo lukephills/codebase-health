@@ -13,6 +13,7 @@ Treat arguments as a mode followed by optional scope. Default to `audit`. Clarif
 2. Read the [standard](references/standard.md). Combine applicable profiles per component. Load only those needed.
    - [TypeScript and JavaScript](references/languages/typescript.md), [C++](references/languages/cpp.md), [Rust](references/languages/rust.md)
    - [Web](references/applications/web.md), [Audio](references/applications/audio.md)
+   - [Exploratory testing](references/exploration.md) for interfaces or logic with many reachable states
    - For other stacks, map established native tools to the same requirements. Flag unverified mappings.
 3. Trace each relevant gate from local command through authoritative settings to CI enforcement. Check installed versions, actual input sets, thresholds, exceptions, baseline identities and failure propagation. Look for green jobs that skip work.
 4. Inspect commands and lifecycle hooks before execution. In read-only modes never install, fix, build in place if it writes, refresh references, or edit files. Use an isolated disposable copy for checks that need outputs when safe and representative. Otherwise report the blocker. Never discard user changes or run untrusted code with secrets.
@@ -39,13 +40,13 @@ Use the requested tier, defaulting to fast. Treat a documented project tier as a
 | --- | --- | --- |
 | fast | During edits | Targeted tests, type checks, lightweight lint, size and boundary checks |
 | full | Handoff and merge | All mandatory first-party checks including build, dependency analysis, integration, critical flows and applicable golden comparisons |
-| deep | Risky changes, scheduled runs and releases | Full plus applicable instrumentation, stress, performance, platform and host suites |
+| deep | Risky changes, scheduled runs and releases | Full plus applicable exploratory runs, instrumentation, stress, performance, platform and host suites |
 
 Measure wall time. Include mandatory deep jobs at relevant milestones. Preserve failures even if later commands succeed.
 
 ### review [diff or branch]
 
-Use the requested comparison, stating base and head. For a branch use its merge base with the agreed base. Otherwise inspect staged, unstaged and relevant untracked changes. Run safe checks on the reviewed revision. Distinguish existing debt from regressions. Review naming, cohesion, unnecessary changes, duplicate or obsolete prose, test quality and attempts to bypass gates. Give locations and concrete consequences. Leave fixes to the owner.
+Use the requested comparison, stating base and head. For a branch use its merge base with the agreed base. Otherwise inspect staged, unstaged and relevant untracked changes. Run safe checks on the reviewed revision. Distinguish existing debt from regressions. Review naming, cohesion, unnecessary changes, duplicate or obsolete prose, test quality and attempts to bypass gates. Where an exploratory spec exists, check that new interactions and lasting promises reach it. Give locations and concrete consequences. Leave fixes to the owner.
 
 ## Return in conversation
 
