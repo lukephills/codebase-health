@@ -42,6 +42,8 @@ Exercise failure paths and check resource lifetimes, memory, concurrency, undefi
 
 Assert observable contracts, including errors. Prioritise integration and subsystem tests with useful diagnostics and end-to-end tests for critical workflows. Use focused unit tests for algorithms, edge cases and regressions. Reproduce a bug with a failing test before fixing it when practical. Avoid excessive mocks, implementation coupling and quotas for tests or coverage.
 
+Where many action sequences are possible, state the properties that must always hold and explore them with generated input. Prove each property can fail, and measure that runs reach the states it checks.
+
 Control seeds, fixtures, clocks and environments. Track flakes and expose skips. Measure duration and schedule expensive suites at appropriate milestones. Choose small meaningful visual, audio or event references where output matters. Establish tolerances and environment before comparison. Keep actual output separate. Require intentional, explained and reviewed reference changes.
 
 ## 8. Validation integrity

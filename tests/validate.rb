@@ -32,7 +32,7 @@ source = metadata('SKILL.md')
 abort 'Unexpected portable metadata' unless source.keys.sort == %w[description name]
 links('.')
 references = Dir.glob('references/**/*.md')
-abort 'Missing profiles' unless references.size == 6
+abort 'Missing profiles' unless references.size == 7
 references.each do |path|
   abort "Unreachable reference #{path}" unless File.read('SKILL.md').include?("](#{path})")
 end
